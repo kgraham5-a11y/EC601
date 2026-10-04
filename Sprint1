@@ -1,0 +1,79 @@
+Sprint 1 Plan
+1. Mission: For ophthalmologists and primary care clinicians who must decide whether a diabetic patient needs anti-VEGF injections, laser therapy, or just monitoring, the Retinal Vessel Degradation Analyzer is a deep learning diagnostic severity tool that delivers quantified retinal health scores from retinal images.
+2. Target User: Ophthalmologists
+3. User Stories:
+•	As an endocrinologist managing diabetic patients, I want the system to classify retinal photographs into 5 severity grades in seconds, so that I can immediately identify which patients need urgent ophthalmology referral vs. routine follow-up during clinic visits.
+o	Acceptance Criteria: System achieves >75% accuracy classifying 5 severity classes
+•	As a primary care physician, I want to screen for diabetic retinopathy during routine visits, so that I can catch early disease and refer immediately instead of sending patients away without knowing their retinal status.
+o	Acceptance Criteria: System produces severity score in < 5 seconds
+•	As a primary care physician skeptical of AI, I want to see which parts of the retina the system focused on, so that I can verify the AI is looking at clinically relevant areas and trust the result.
+o	Acceptance Criteria: System highlights problems in the images, either with values discussing vessel parameters or heatmap
+•	As a patient, I want same-day screening results during my endocrinology visit, so that I can start treatment immediately if needed instead of waiting weeks for an ophthalmology appointment.
+o	Acceptance Criteria: Results available before leaving clinic.
+•	As a researcher running a clinical trial on diabetic retinopathy treatments, I want standardized, automated severity scoring across all patient visits, so that I can reliably measure treatment response without inter-observer variability confounding results.
+o	Acceptance Criteria: Same image analyzed multiple times gives same score
+4. Feasibility: Downloaded Diabetic Retinopathy Dataset from Kaggle. It contains 35,000 color fundus photography images and labels from 0-4 to rate retinopathy severity for every image. 
+5. Tooling:
+Language: Python 3.8+
+Why: Industry standard for ML/data science; Easy to learn, large ecosystem (Deep Learning Framework: PyTorch 2.0
+Why: Best for medical imaging + transfer learning; Better docs than TensorFlow for beginners 
+Base Model: ResNet18 
+Why: Transfer learning = needs 1/10 data vs. training from scratch; Proven on medical images (hundreds of papers); Fast training (~30 min on GPU)
+Feature Extraction: scikit-image 0.21.0
+Why: Vessel density, branching, tortuosity algorithms built-in - Morphological operations (skeletonize, label) 
+Image Processing: OpenCV 4.8.0
+Why: Fast image I/O, thresholding, connected components; Industry standard
+Data Processing: Pandas 2.0 + NumPy 1.24
+ Why: Organize training data, labels, metadata; Standard for ML pipelines 
+Visualization: Matplotlib 3.7 + Seaborn 0.12
+Why: Create plots, heatmaps, confusion matrices for reports; Publication-quality figures
+Interactive Development: Jupyter Notebook
+Why: Explore data, test code, visualize results iteratively
+Version Control: GitHub
+Why: Track code changes, collaborate, backup; Standard in software engineering
+6. Demo Sentence: By the end of the two weeks, I will have downloaded and familiarized myself with the data and watched multiple YouTube videos to familiarize myself with deep learning.
+7. Riskiest Assumption: The dataset downloads, loads, and trains without fundamental issues. I change direction if the dataset does not appear to have the proper labels or does not download properly.
+Other assumptions:
+•	I can write code that successfully extracts vessel density, branching complexity, and tortuosity from retinal images with consistent results.
+•	ResNet18 can learn to classify all 5 DR severity classes with >75% accuracy. 
+8. Evaluation with Baseline:
+Baseline 1: Published DR Detection Models
+•	Source: Kaggle DR competition results (2015)
+•	Performance: Winners achieved ∼85% accuracy on 5-class classification
+•	Our Target: Match or exceed 75% (acknowledge smaller budget/scope)
+•	Why: Proves our approach is competitive with published work
+Baseline 2: Clinical Grading by Ophthalmologists
+•	Source: Inter-rater reliability studies on DR grading
+•	Performance: Ophthalmologists agree ∼80% of the time (inter-observer agreement)
+•	Our Target: Achieve >75% (within range of human variability)
+•	Why: Shows AI matches human performance
+Baseline 3: Manual Vessel Density Measurement
+•	Source: Clinical standard (ophthalmologists manually count vessels)
+•	Performance: Takes 15-30 minutes per image
+•	Our Target: <5 seconds per image
+•	Why: Proves automation saves time
+9. Related Work:
+Kaggle Competition Overview: https://www.kaggle.com/c/diabetic-retinopathy-detection 
+•	Title: "Diabetic Retinopathy Detection" (2015)
+•	What it does: Competition with 35K labeled images, CNN solutions
+Google EyePACS Deep Learning Study: https://jamanetwork.com/journals/jama/fullarticle/2588763 
+•	Title: "Development and Validation of a Deep Learning Algorithm for Detection of Diabetic Retinopathy in Retinal Fundus Photographs"
+•	What it does: CNN matches ophthalmologist performance on DR detection
+ResNet Transfer Learning for Medical Imaging: 
+•	Title: "Transfusion: Understanding Transfer Learning with Applications to Medical Imaging" (or similar)
+•	What it does: Shows transfer learning works better than training from scratch on medical images
+10. Harm:
+Classifying DR as worse than it actually is – wastes time because ophthalmologist has to recheck
+Classifying DR as better than it actually is (worst harm) – denies patients the treatment they need urgently
+
+BU Professors:
+Irving Bigio: Studies how light interacts with tissue, which is exactly what happens during the retinal images.
+How do I know the model is learning something physically meaningful vs. just pattern-matching on image artifacts?
+David Boas: Has done work with tumor detection using BraTs data set; Very relevant because using deep learning for tumors
+What's the minimum performance threshold before a system like this is actually useful in clinical practice?
+
+
+
+
+
+
