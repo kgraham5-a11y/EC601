@@ -1,0 +1,208 @@
+Device: cuda
+Train images by grade: {0: 20707, 1: 1965, 2: 4193, 3: 685, 4: 550}
+Validation images by grade: {0: 5103, 1: 478, 2: 1099, 3: 188, 4: 158}
+Expected sampler proportions (%): {0: 47.6, 1: 14.6, 2: 21.4, 3: 8.6, 4: 7.8}
+Downloading: "https://download.pytorch.org/models/densenet121-a639ec97.pth" to /projectnb/ece601/kgraham5/diabetic-retinopathy/torch_cache/hub/checkpoints/densenet121-a639ec97.pth
+\nEpoch 1/10: training loss=1.0078
+Training accuracy on sampled batches: 0.596
+Validation prediction counts: {0: 5335, 1: 232, 2: 968, 3: 281, 4: 210}
+Per-grade metrics (grade: precision, recall, F1):
+  0: precision=0.844, recall=0.882, F1=0.863 (n=5103)
+  1: precision=0.155, recall=0.075, F1=0.101 (n=478)
+  2: precision=0.472, recall=0.416, F1=0.442 (n=1099)
+  3: precision=0.349, recall=0.521, F1=0.418 (n=188)
+  4: precision=0.457, recall=0.608, F1=0.522 (n=158)
+Accuracy:          0.739
+Balanced accuracy: 0.500
+Macro-F1:          0.469
+Grade MAE:         0.423
+Confusion matrix (actual rows, predicted columns):
+       predicted 0  1  2  3  4
+actual 0:      4503  165  361  18  56
+actual 1:      378  36  56  3  5
+actual 2:      432  31  457  137  42
+actual 3:      11  0  68  98  11
+actual 4:      11  0  26  25  96
+Saved new best checkpoint: macro-F1=0.469
+\nEpoch 2/10: training loss=0.7744
+Training accuracy on sampled batches: 0.690
+Validation prediction counts: {0: 5464, 1: 270, 2: 826, 3: 253, 4: 213}
+Per-grade metrics (grade: precision, recall, F1):
+  0: precision=0.844, recall=0.903, F1=0.872 (n=5103)
+  1: precision=0.126, recall=0.071, F1=0.091 (n=478)
+  2: precision=0.513, recall=0.386, F1=0.441 (n=1099)
+  3: precision=0.344, recall=0.463, F1=0.395 (n=188)
+  4: precision=0.446, recall=0.601, F1=0.512 (n=158)
+Accuracy:          0.747
+Balanced accuracy: 0.485
+Macro-F1:          0.462
+Grade MAE:         0.395
+Confusion matrix (actual rows, predicted columns):
+       predicted 0  1  2  3  4
+actual 0:      4609  191  265  9  29
+actual 1:      372  34  66  3  3
+actual 2:      446  43  424  131  55
+actual 3:      19  2  49  87  31
+actual 4:      18  0  22  23  95
+\nEpoch 3/10: training loss=0.5817
+Training accuracy on sampled batches: 0.772
+Validation prediction counts: {0: 4797, 1: 793, 2: 1000, 3: 304, 4: 132}
+Per-grade metrics (grade: precision, recall, F1):
+  0: precision=0.863, recall=0.811, F1=0.836 (n=5103)
+  1: precision=0.124, recall=0.205, F1=0.154 (n=478)
+  2: precision=0.509, recall=0.463, F1=0.485 (n=1099)
+  3: precision=0.322, recall=0.521, F1=0.398 (n=188)
+  4: precision=0.667, recall=0.557, F1=0.607 (n=158)
+Accuracy:          0.702
+Balanced accuracy: 0.511
+Macro-F1:          0.496
+Grade MAE:         0.427
+Confusion matrix (actual rows, predicted columns):
+       predicted 0  1  2  3  4
+actual 0:      4139  584  337  30  13
+actual 1:      302  98  66  11  1
+actual 2:      332  100  509  137  21
+actual 3:      8  8  65  98  9
+actual 4:      16  3  23  28  88
+Saved new best checkpoint: macro-F1=0.496
+\nEpoch 4/10: training loss=0.4311
+Training accuracy on sampled batches: 0.837
+Validation prediction counts: {0: 5360, 1: 246, 2: 1048, 3: 254, 4: 118}
+Per-grade metrics (grade: precision, recall, F1):
+  0: precision=0.852, recall=0.895, F1=0.873 (n=5103)
+  1: precision=0.138, recall=0.071, F1=0.094 (n=478)
+  2: precision=0.499, recall=0.476, F1=0.487 (n=1099)
+  3: precision=0.354, recall=0.479, F1=0.407 (n=188)
+  4: precision=0.695, recall=0.519, F1=0.594 (n=158)
+Accuracy:          0.754
+Balanced accuracy: 0.488
+Macro-F1:          0.491
+Grade MAE:         0.377
+Confusion matrix (actual rows, predicted columns):
+       predicted 0  1  2  3  4
+actual 0:      4567  181  328  13  14
+actual 1:      368  34  72  3  1
+actual 2:      403  30  523  128  15
+actual 3:      9  1  82  90  6
+actual 4:      13  0  43  20  82
+\nEpoch 5/10: training loss=0.3351
+Training accuracy on sampled batches: 0.876
+Validation prediction counts: {0: 5274, 1: 394, 2: 1018, 3: 156, 4: 184}
+Per-grade metrics (grade: precision, recall, F1):
+  0: precision=0.845, recall=0.874, F1=0.859 (n=5103)
+  1: precision=0.104, recall=0.086, F1=0.094 (n=478)
+  2: precision=0.489, recall=0.453, F1=0.470 (n=1099)
+  3: precision=0.410, recall=0.340, F1=0.372 (n=188)
+  4: precision=0.495, recall=0.576, F1=0.532 (n=158)
+Accuracy:          0.733
+Balanced accuracy: 0.466
+Macro-F1:          0.466
+Grade MAE:         0.414
+Confusion matrix (actual rows, predicted columns):
+       predicted 0  1  2  3  4
+actual 0:      4458  273  342  14  16
+actual 1:      358  41  70  3  6
+actual 2:      421  73  498  60  47
+actual 3:      20  4  76  64  24
+actual 4:      17  3  32  15  91
+\nEpoch 6/10: training loss=0.2726
+Training accuracy on sampled batches: 0.901
+Validation prediction counts: {0: 5444, 1: 445, 2: 888, 3: 112, 4: 137}
+Per-grade metrics (grade: precision, recall, F1):
+  0: precision=0.840, recall=0.896, F1=0.867 (n=5103)
+  1: precision=0.124, recall=0.115, F1=0.119 (n=478)
+  2: precision=0.577, recall=0.466, F1=0.515 (n=1099)
+  3: precision=0.473, recall=0.282, F1=0.353 (n=188)
+  4: precision=0.657, recall=0.570, F1=0.610 (n=158)
+Accuracy:          0.752
+Balanced accuracy: 0.466
+Macro-F1:          0.493
+Grade MAE:         0.376
+Confusion matrix (actual rows, predicted columns):
+       predicted 0  1  2  3  4
+actual 0:      4571  305  203  5  19
+actual 1:      377  55  39  2  5
+actual 2:      457  74  512  43  13
+actual 3:      16  9  100  53  10
+actual 4:      23  2  34  9  90
+\nEpoch 7/10: training loss=0.2236
+Training accuracy on sampled batches: 0.920
+Validation prediction counts: {0: 5488, 1: 414, 2: 895, 3: 113, 4: 116}
+Per-grade metrics (grade: precision, recall, F1):
+  0: precision=0.833, recall=0.896, F1=0.863 (n=5103)
+  1: precision=0.109, recall=0.094, F1=0.101 (n=478)
+  2: precision=0.550, recall=0.448, F1=0.493 (n=1099)
+  3: precision=0.442, recall=0.266, F1=0.332 (n=188)
+  4: precision=0.681, recall=0.500, F1=0.577 (n=158)
+Accuracy:          0.745
+Balanced accuracy: 0.441
+Macro-F1:          0.473
+Grade MAE:         0.389
+Confusion matrix (actual rows, predicted columns):
+       predicted 0  1  2  3  4
+actual 0:      4570  295  229  2  7
+actual 1:      380  45  49  0  4
+actual 2:      481  66  492  44  16
+actual 3:      26  6  96  50  10
+actual 4:      31  2  29  17  79
+\nEpoch 8/10: training loss=0.1947
+Training accuracy on sampled batches: 0.930
+Validation prediction counts: {0: 5304, 1: 401, 2: 1105, 3: 105, 4: 111}
+Per-grade metrics (grade: precision, recall, F1):
+  0: precision=0.848, recall=0.881, F1=0.864 (n=5103)
+  1: precision=0.137, recall=0.115, F1=0.125 (n=478)
+  2: precision=0.518, recall=0.520, F1=0.519 (n=1099)
+  3: precision=0.438, recall=0.245, F1=0.314 (n=188)
+  4: precision=0.676, recall=0.475, F1=0.558 (n=158)
+Accuracy:          0.747
+Balanced accuracy: 0.447
+Macro-F1:          0.476
+Grade MAE:         0.385
+Confusion matrix (actual rows, predicted columns):
+       predicted 0  1  2  3  4
+actual 0:      4497  283  303  4  16
+actual 1:      365  55  56  0  2
+actual 2:      412  60  572  41  14
+actual 3:      14  3  121  46  4
+actual 4:      16  0  53  14  75
+\nEpoch 9/10: training loss=0.1656
+Training accuracy on sampled batches: 0.941
+Validation prediction counts: {0: 5727, 1: 111, 2: 844, 3: 171, 4: 173}
+Per-grade metrics (grade: precision, recall, F1):
+  0: precision=0.835, recall=0.937, F1=0.883 (n=5103)
+  1: precision=0.099, recall=0.023, F1=0.037 (n=478)
+  2: precision=0.555, recall=0.426, F1=0.482 (n=1099)
+  3: precision=0.415, recall=0.378, F1=0.396 (n=188)
+  4: precision=0.549, recall=0.601, F1=0.574 (n=158)
+Accuracy:          0.773
+Balanced accuracy: 0.473
+Macro-F1:          0.474
+Grade MAE:         0.363
+Confusion matrix (actual rows, predicted columns):
+       predicted 0  1  2  3  4
+actual 0:      4784  71  223  6  19
+actual 1:      416  11  46  3  2
+actual 2:      488  27  468  78  38
+actual 3:      21  1  76  71  19
+actual 4:      18  1  31  13  95
+\nEpoch 10/10: training loss=0.1552
+Training accuracy on sampled batches: 0.945
+Validation prediction counts: {0: 5454, 1: 371, 2: 954, 3: 113, 4: 134}
+Per-grade metrics (grade: precision, recall, F1):
+  0: precision=0.842, recall=0.899, F1=0.870 (n=5103)
+  1: precision=0.140, recall=0.109, F1=0.122 (n=478)
+  2: precision=0.541, recall=0.470, F1=0.503 (n=1099)
+  3: precision=0.469, recall=0.282, F1=0.352 (n=188)
+  4: precision=0.604, recall=0.513, F1=0.555 (n=158)
+Accuracy:          0.753
+Balanced accuracy: 0.454
+Macro-F1:          0.480
+Grade MAE:         0.380
+Confusion matrix (actual rows, predicted columns):
+       predicted 0  1  2  3  4
+actual 0:      4590  256  240  8  9
+actual 1:      364  52  60  1  1
+actual 2:      454  58  516  46  25
+actual 3:      15  4  98  53  18
+actual 4:      31  1  40  5  81
+Training complete. Best validation macro-F1: 0.496

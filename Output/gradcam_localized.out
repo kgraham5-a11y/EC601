@@ -1,0 +1,13 @@
+Device: cuda
+Selected 10 validation examples.
+correct: true=0, predicted=0, confidence=0.831 -> correct_true0_pred0_5095_left.png
+wrong: true=0, predicted=1, confidence=0.573 -> wrong_true0_pred1_22051_left.png
+correct: true=1, predicted=1, confidence=0.491 -> correct_true1_pred1_7468_right.png
+wrong: true=1, predicted=0, confidence=0.540 -> wrong_true1_pred0_20147_left.png
+correct: true=2, predicted=2, confidence=0.501 -> correct_true2_pred2_26163_right.png
+wrong: true=2, predicted=0, confidence=0.513 -> wrong_true2_pred0_12895_left.png
+correct: true=3, predicted=3, confidence=0.563 -> correct_true3_pred3_7137_right.png
+wrong: true=3, predicted=2, confidence=0.722 -> wrong_true3_pred2_11871_left.png
+correct: true=4, predicted=4, confidence=0.354 -> correct_true4_pred4_36531_left.png
+wrong: true=4, predicted=3, confidence=0.641 -> wrong_true4_pred3_30570_left.png
+Grad-CAM overlays saved in: /projectnb/ece601/kgraham5/diabetic-retinopathy/gradcam_results_densenet121_localized
